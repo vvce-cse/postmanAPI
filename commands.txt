@@ -1,2 +1,7 @@
 docker rm -f vvce-mock-api
 docker run -d --name vvce-mock-api -p 4000:3000 -v "%cd%\db.json:/db.json" node:20-alpine npx -y json-server@0.17.4 /db.json --host 0.0.0.0 --port 3000
+
+docker ps -a --filter "name=vvce-mock-api"
+docker logs vvce-mock-api
+
+powershell -Command "Set-Content -Path db.json -Value '{\"posts\":[{\"id\":1,\"title\":\"Initial Post\",\"body\":\"Ready\",\"userId\":1}]}' -Encoding Ascii" type db.json
