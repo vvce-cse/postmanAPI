@@ -5,3 +5,4 @@ docker ps -a --filter "name=vvce-mock-api"
 docker logs vvce-mock-api
 
 powershell -Command "Set-Content -Path db.json -Value '{\"posts\":[{\"id\":1,\"title\":\"Initial Post\",\"body\":\"Ready\",\"userId\":1}]}' -Encoding Ascii" type db.json
+docker restart vvce-mock-api
