@@ -6,3 +6,6 @@ docker logs vvce-mock-api
 
 powershell -Command "Set-Content -Path db.json -Value '{\"posts\":[{\"id\":1,\"title\":\"Initial Post\",\"body\":\"Ready\",\"userId\":1}]}' -Encoding Ascii" type db.json
 docker restart vvce-mock-api
+
+
+in the browser type : http://localhost:4000/posts
