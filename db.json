@@ -1,1 +1,0 @@
-echo {"posts":[{"id":1,"title":"Initial Post","body":"Ready","userId":1}]} > db.json
